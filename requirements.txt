@@ -1,0 +1,12 @@
+
+streamlit
+pytesseract
+Pillow
+PyMuPDF
+python-docx
+sentence-transformers
+transformers
+torch
+faiss-cpu
+numpy
+ollama
